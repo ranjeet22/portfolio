@@ -48,13 +48,13 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     accentColor: '#4285F4',
     logoType: 'google',
     description:
-      'Representing Google Gemini at DSEU and building an AI-driven student community through hands-on workshops, creative competitions, live demonstrations and university collaborations.',
+      'As a Google Student Ambassador, I help students at DSEU explore the possibilities of artificial intelligence through hands-on learning, creative challenges and campus collaborations.',
     prominentAchievement: '100+ Students Reached',
     highlights: [
-      'Promoted AI literacy and adoption among 100+ students.',
+      'Engaged 100+ students through AI awareness and hands-on learning initiatives.',
       "Organized AI-powered events, including Battle of Bands and Freshers' Party Planning Night.",
-      'Collaborated with university clubs to encourage AI exploration and creativity.',
-      'Successfully completed Semester 1 of the Google Student Ambassador Program 2026.',
+      'Collaborated with university clubs to create opportunities for AI experimentation and creative learning.',
+      'Completed Semester 1 of the Google Student Ambassador Program 2026.',
     ],
     skills: [
       'Leadership',
@@ -108,28 +108,28 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     accentColor: '#4ADE80',
     logoType: 'future-interns',
     description:
-      'Worked on three data science projects involving business intelligence, predictive modeling and marketing analytics, transforming raw datasets into meaningful business insights.',
+      'Worked on three data science projects, using business intelligence, predictive modeling and statistical analysis to uncover meaningful insights from real-world datasets.',
     metrics: [
       { value: '3', label: 'Projects Completed' },
       { value: '$22.91M', label: 'Sales Analyzed' },
-      { value: '0.87', label: 'Model AUC-ROC' },
+      { value: '0.87', label: 'ROC-AUC' },
     ],
     projects: [
       {
         name: 'Supplement Sales Analysis',
-        summary: 'Developed a 13-visual Power BI dashboard analyzing $22.91M in sales.',
+        summary: 'Developed an interactive Power BI dashboard using DAX and Power Query to analyze $22.91M in supplement sales.',
         repoUrl: 'https://github.com/ranjeet22/Supplement-Sales-Data-Analysis-Dashboard',
       },
       {
         name: 'Customer Churn Prediction',
         summary:
-          'Developed an artificial neural network trained on 10,000 customer records, achieving a reported 0.87 AUC-ROC.',
+          'Developed a TensorFlow/Keras neural network for customer churn prediction using 10,000 customer records, achieving a reported 0.87 ROC-AUC.',
         repoUrl: 'https://github.com/ranjeet22/FUTURE_DS_02',
       },
       {
         name: 'Marketing Funnel Analysis',
         summary:
-          'Analyzed 842 closed deals across 33 business segments to identify conversion patterns and marketing opportunities.',
+          'Analyzed 842 closed deals across 33 business segments to identify acquisition patterns and seller characteristics associated with revenue.',
         repoUrl: 'https://github.com/ranjeet22/FUTURE_DS_03',
       },
     ],
@@ -181,13 +181,13 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
     id: 'editorial-head',
     role: 'Editorial Head',
-    organization: 'URJA Newsletter, BPDSEU',
+    organization: 'URJA Newsletter, DSEU',
     duration: 'Appointed January 2026',
     type: 'Editorial Leadership',
     accentColor: '#F59E0B',
     logoType: 'dseu',
     description:
-      'Appointed as the Editorial Head of URJA, the university newsletter at Bhai Parmanand Campus, DSEU, combining creative communication, editorial leadership and student engagement.',
+      'Appointed as Editorial Head of URJA, the university newsletter at Bhai Parmanand Campus, DSEU. This role reflects my interest in creative communication, editorial leadership and student engagement beyond technology.',
     skills: [
       'Editorial Management',
       'Creative Writing',

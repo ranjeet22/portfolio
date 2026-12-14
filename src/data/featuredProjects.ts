@@ -46,9 +46,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'agenthub',
     name: 'AgentHub',
     problem:
-      'General-purpose LLM chats frequently hallucinate or omit verifiable citations when answering domain-specific questions across research papers, books, space data, or environmental telemetry.',
+      'General-purpose AI assistants often struggle to provide reliable, source-backed answers to specialized questions. Finding trustworthy information across different domains usually requires searching multiple platforms.',
     about:
-      'A multi-agent information retrieval platform with intent routing across six specialized tool-using agents—Orby (OpenAlex & arXiv), Biblio (Open Library), Cosmo (NASA), Atlas (Wikidata), Breeze (OpenAQ), and Palette (The Met)—rendering structured visual evidence with source links and BYOK support.',
+      'AgentHub is a multi-agent intelligence platform that connects six specialized AI agents with 10 external APIs. It retrieves domain-specific information, presents structured visual evidence with source citations, and uses deterministic intent routing to select the appropriate agent without additional LLM calls.',
     technologies: [
       { id: 'python', name: 'Python' },
       { id: 'fastapi', name: 'FastAPI' },
@@ -72,9 +72,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'visionx',
     name: 'VisionX',
     problem:
-      'Municipal recycling streams suffer from high contamination because people struggle to identify how mixed everyday items should be sorted, handled, or disposed of safely.',
+      'Identifying waste and knowing how to dispose of it correctly can be confusing. Incorrect waste segregation contributes to recycling contamination and inefficient waste management.',
     about:
-      'A dual-model computer vision and conversational AI platform combining Ultralytics YOLOv8 (person detection) and Roboflow (waste detection) with bounding-box normalization, a detection-aware Strands agent with local knowledge-base fallback, on-device speech-to-text via Cactus Compute Whistle, and MySQL authentication.',
+      'VisionX combines computer vision and conversational AI to identify everyday waste and provide contextual disposal guidance. Its concurrent YOLOv8 and Roboflow detection pipeline integrates with a voice-enabled AI assistant, featuring safety guardrails, multi-model LLM failover and a deterministic knowledge-base fallback.',
     technologies: [
       { id: 'python', name: 'Python' },
       { id: 'fastapi', name: 'FastAPI' },
@@ -98,9 +98,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'diagnosis',
     name: 'Diagnōsis',
     problem:
-      'Healthcare analysts need rapid cohort exploration and natural-language insights from clinical CSV datasets without storing sensitive patient records in persistent external databases.',
+      'Exploring healthcare datasets often requires technical expertise and time-consuming manual analysis, making it difficult to quickly uncover meaningful patterns and insights.',
     about:
-      'A clinical dataset analytics console that uses Google Gemini to map raw CSV columns onto healthcare schemas, computes high-speed local Pandas DAG aggregations entirely in memory with zero persistent patient log storage, and supports conversational cohort queries.',
+      'Diagnōsis is an AI-powered healthcare analytics platform that transforms clinical datasets into interactive dashboards and conversational insights. It combines automated schema mapping, statistical analysis and natural-language queries to make healthcare data easier to explore and understand.',
     technologies: [
       { id: 'python', name: 'Python' },
       { id: 'fastapi', name: 'FastAPI' },
@@ -123,9 +123,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     id: 'omnivision',
     name: 'OmniVision',
     problem:
-      'Long-form video and audio recordings contain dense information that is tedious to scrub through, difficult to search semantically, and often spans English and Hinglish speech.',
+      'Long videos, meetings and lectures contain valuable information, but finding specific answers or extracting important insights often requires reviewing the entire recording.',
     about:
-      'A local multimodal RAG engine that ingests YouTube URLs or uploaded media via yt-dlp and FFmpeg, transcribes locally with OpenAI Whisper, handles Hinglish translation with Sarvam AI, indexes embeddings in ChromaDB, and powers conversational Q&A through Mistral AI.',
+      'OmniVision transforms videos and audio recordings into searchable knowledge through multilingual transcription, AI-powered summarization and conversational RAG. It extracts key decisions and action items while allowing users to ask questions about the content using semantic retrieval.',
     technologies: [
       { id: 'python', name: 'Python' },
       { id: 'flask', name: 'Flask' },

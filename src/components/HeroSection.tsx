@@ -41,9 +41,9 @@ export function HeroSection({ onOpenResume, onOpenContact }: HeroSectionProps) {
             </h1>
 
             <p className="hero-subtitle">
-              AI Engineer &amp; Full-Stack Builder. Building complete AI-powered applications—from
-              multi-agent orchestration and computer vision pipelines to backend APIs, interactive
-              interfaces, and production deployments.
+              I build AI-powered systems, combining intelligent agents, machine learning and
+              software engineering to solve real-world problems. I enjoy exploring emerging
+              technologies, experimenting with new ideas and turning them into functional products.
             </p>
 
             <div className="hero-meta">
@@ -53,11 +53,11 @@ export function HeroSection({ onOpenResume, onOpenContact }: HeroSectionProps) {
               </span>
               <span className="hero-meta-item">
                 <GraduationCap size={14} aria-hidden="true" />
-                DSEU B.Tech AI &apos;28 · 9.4 CGPA
+                B.Tech AI &apos;28 · 9.4 CGPA
               </span>
               <span className="hero-meta-item">
                 <Code2 size={14} aria-hidden="true" />
-                486 LeetCode · Knight
+                480+ Problems Solved · Knight
               </span>
             </div>
 

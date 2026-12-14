@@ -25,7 +25,7 @@ export const PROJECT_LAB_ITEMS: ProjectLabItem[] = [
   {
     id: 'multi-agent-research-system',
     name: 'Multi-Agent Research System',
-    description: 'Four-stage agentic pipeline for web research and critique.',
+    description: 'AI-powered research pipeline for web search, information extraction, report generation and critique.',
     repoUrl: 'https://github.com/ranjeet22/Multi-Agent-Research-System',
     imagePath: null,
     placeholderType: 'research-pipeline',
@@ -39,7 +39,7 @@ export const PROJECT_LAB_ITEMS: ProjectLabItem[] = [
   {
     id: 'simple-rag-from-scratch',
     name: 'Simple RAG from Scratch',
-    description: 'Local RAG chatbot for querying custom uploaded datasets.',
+    description: 'Conversational RAG application for querying uploaded content using local AI models.',
     repoUrl: 'https://github.com/ranjeet22/Simple-RAG-from-scratch',
     imagePath: '/images/lab/simple-rag.webp',
     technologies: [
@@ -51,7 +51,7 @@ export const PROJECT_LAB_ITEMS: ProjectLabItem[] = [
   {
     id: 'youtube-video-recommendation',
     name: 'YouTube Video Recommendation System',
-    description: 'Content-based video discovery app using YouTube Data API.',
+    description: 'Content-based recommendation system for discovering relevant YouTube videos.',
     repoUrl: 'https://github.com/ranjeet22/Youtube-Video-Recommendation-System',
     imagePath: '/images/lab/youtube-recs.webp',
     technologies: [
@@ -76,7 +76,7 @@ export const PROJECT_LAB_ITEMS: ProjectLabItem[] = [
   {
     id: 'github-city',
     name: 'GitHub City',
-    description: 'Interactive 3D procedural city driven by GitHub commits.',
+    description: 'An interactive 3D city generated from GitHub contribution activity.',
     repoUrl: 'https://github.com/ranjeet22/github-city',
     imagePath: null,
     placeholderType: 'github-city',
@@ -110,7 +110,7 @@ export const PROJECT_LAB_ITEMS: ProjectLabItem[] = [
   {
     id: 'customer-churn-prediction',
     name: 'Customer Churn Prediction',
-    description: 'Bank churn ANN classifier paired with Power BI dashboard.',
+    description: 'Neural network for predicting bank customer churn, paired with a Power BI dashboard.',
     repoUrl: 'https://github.com/ranjeet22/FUTURE_DS_02',
     imagePath: '/images/lab/customer-churn.webp',
     technologies: [
@@ -123,7 +123,7 @@ export const PROJECT_LAB_ITEMS: ProjectLabItem[] = [
   {
     id: 'hr-cold-email-n8n',
     name: 'HR Cold Email Automation using n8n',
-    description: 'Automated n8n workflow for targeted HR email outreach.',
+    description: 'Automated email outreach workflow built using n8n.',
     repoUrl: 'https://github.com/ranjeet22/HR-Cold-Email-Automation-using-n8n',
     imagePath: '/images/lab/hr-n8n.webp',
     technologies: [{ id: 'n8n', name: 'n8n' }],

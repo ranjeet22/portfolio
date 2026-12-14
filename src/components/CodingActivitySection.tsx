@@ -10,7 +10,7 @@ export function CodingActivitySection() {
           Coding Activity
         </h2>
         <p className="section-subtitle">
-          Problem-solving consistency on LeetCode and open-source contributions on GitHub.
+          Tracking my problem-solving journey on LeetCode and development activity on GitHub.
         </p>
       </div>
 

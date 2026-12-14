@@ -19,7 +19,7 @@ const EDUCATION_ITEMS: EducationItem[] = [
     institution: 'Sarvodaya Bal Vidyalaya',
     period: '2010 – 2023',
     description:
-      'Built strong fundamentals in Physics, Chemistry, and Mathematics alongside disciplined problem-solving habits.',
+      'Developed a strong foundation in Physics, Chemistry and Mathematics, along with an early interest in science and problem-solving.',
     metrics: ['PCM', '86%'],
     imageSrc: '/images/school.png',
     imageAlt: 'Books illustration for School education',
@@ -41,7 +41,7 @@ const EDUCATION_ITEMS: EducationItem[] = [
     institution: 'Bhai Parmanand Delhi Skill and Entrepreneurship University',
     period: '2024 – 2028',
     description:
-      'Pursuing B.Tech in Artificial Intelligence—building end-to-end AI systems, multi-agent apps, and full-stack software.',
+      'Pursuing a B.Tech in Artificial Intelligence, with a focus on machine learning, intelligent systems and practical AI applications.',
     metrics: ['B.Tech AI', '9.4 CGPA'],
     imageSrc: '/images/university.png',
     imageAlt: 'Graduation cap illustration for University education',
@@ -74,7 +74,7 @@ export function EducationSection() {
           Education
         </h2>
         <p className="section-subtitle">
-          Academic milestones and foundational studies in science and artificial intelligence.
+          My academic journey from science and mathematics to artificial intelligence.
         </p>
       </div>
 

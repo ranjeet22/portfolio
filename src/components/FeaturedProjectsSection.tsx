@@ -47,7 +47,7 @@ export function FeaturedProjectsSection() {
           Featured Projects
         </h2>
         <p className="section-subtitle">
-          End-to-end AI systems combining models, APIs, interactive interfaces and deployments.
+          Selected projects combining artificial intelligence, software engineering and real-world problem-solving.
         </p>
       </div>
 

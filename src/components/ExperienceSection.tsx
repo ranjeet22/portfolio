@@ -9,7 +9,7 @@ export function ExperienceSection() {
           Experience
         </h2>
         <p className="section-subtitle">
-          Campus leadership, applied data analytics and editorial responsibilities.
+          Experiences that have shaped my technical, creative and leadership skills.
         </p>
       </div>
       <ExperienceTimeline items={EXPERIENCE_ITEMS} />

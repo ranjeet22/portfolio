@@ -29,23 +29,23 @@ export const CodingStatistics = memo(function CodingStatistics() {
     <div className="coding-stats-grid" role="region" aria-label="Coding Statistics">
       <StatisticCard
         value={String(leetcode.totalSolved)}
-        label="Total Problems Solved"
+        label="Problems Solved"
         icon={<Code2 size={17} />}
       />
       <StatisticCard
         value={String(publicRepos)}
-        label="Public GitHub Repositories"
+        label="Public Repositories"
         icon={<FolderGit2 size={17} />}
       />
       <StatisticCard
         value={`${leetcode.longestStreak}d`}
-        label="Longest Coding Streak"
+        label="Longest LeetCode Streak"
         sublabel="2026 calendar"
         icon={<Flame size={17} />}
       />
       <StatisticCard
         value={leetcode.contestRating !== null ? String(leetcode.contestRating) : '—'}
-        label="LeetCode Contest Rating"
+        label="Contest Rating"
         icon={<Trophy size={17} />}
       />
     </div>
